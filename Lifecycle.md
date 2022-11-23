@@ -31,4 +31,20 @@ Nadat ik deze informatie had heb ik 3 verschillende ideeën uitgewerkt. De 3 ide
 
 Hier heb ik er 1 van gekozen en deze heb ik uitgewerkt tot een praatplaat.
 
+## Integreren
 
+x
+
+## Kenmerken
+
+Ik heb mijn Notebook gebruikt en post its om alles te maken. 
+
+## Ontwerpen
+
+Nadat ik het ontwerp heb gekozen en al mijn informatie heb genoteerd ben ik aan de slag gegaan met mijn praatplaat zelf. Ik heb ervoor gekozen om een auto te kiezen met een weg. De eindbestemming was een huis, dit huis staat eigenlijk voor de tijd waar we nu zijn. <br>
+Tijdens de rit heb ik op verschillende plekken gezet wanneer ik ongeveer wat heb geleerd en wat ik dus goed kan. het resultaat is hieronder te zien. <br> 
+
+<img src="https://user-images.githubusercontent.com/112856687/203534686-33d692d6-6a74-4a50-ac30-224548eed7ca.jpeg" width=50%>
+
+## Testen
+x
